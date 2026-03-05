@@ -19,3 +19,6 @@ I worked on large-scale digital platforms for **Stellantis**, collaborating in A
 
 ## Location
 Based in Spain and open to opportunities related to AEM platforms and CMS management.
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/giuseppe-caci/?locale=en-US
