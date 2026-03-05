@@ -1,16 +1,21 @@
-## Hi there 👋
+# Giuseppe Caci
 
-<!--
-**GiuseppeCaci/GiuseppeCaci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enterprise CMS Specialist with experience in **Adobe Experience Manager (AEM)** within international corporate environments.
 
-Here are some ideas to get you started:
+I worked on large-scale digital platforms for **Stellantis**, collaborating in Agile teams and managing structured CMS architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Skills
+- Adobe Experience Manager (AEM)
+- Enterprise CMS Platforms
+- HTML / CSS / JavaScript
+- React
+- REST API
+- WordPress
+
+## Selected Projects
+- Streaming Platform – Full Stack Prototype
+- React Portfolio Website
+- Responsive Website – React & Bootstrap
+
+## Location
+Based in Spain and open to opportunities related to AEM platforms and CMS management.
